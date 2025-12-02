@@ -1,6 +1,6 @@
 # Maintainer: neonvoidx <me@neonvoid.dev>
 pkgname=timesup
-pkgver=0.1.0
+pkgver=0.2.0
 pkgrel=1
 pkgdesc="A lightweight terminal timer with desktop notifications that runs as a daemon"
 arch=('x86_64' 'aarch64')
