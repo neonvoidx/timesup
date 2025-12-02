@@ -8,8 +8,8 @@ url="https://github.com/neonvoidx/timesup"
 license=('MIT')
 depends=('alsa-lib' 'libnotify')
 makedepends=('rust' 'cargo')
-source=("$pkgname-$pkgver.tar.gz::https://github.com/neonvoidx/timesup/archive/v$pkgver.tar.gz")
-sha256sums=('SKIP')
+source=("$pkgname-$pkgver.tar.gz::https://github.com/neonvoidx/timesup/archive/refs/tags/$pkgver.tar.gz")
+sha256sums=('6bc98cb67c3e6e718245806038d73a9f49822808bbad4759b8973f56eb90d616')
 
 prepare() {
     cd "$pkgname-$pkgver"
