@@ -1,6 +1,6 @@
 [package]
 name = "timesup"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 authors = ["neonvoidx <me@neonvoid.dev>"]
 license = "MIT"
@@ -11,8 +11,16 @@ repository = "https://github.com/neonvoidx/timesup"
 readme = "README.md"
 keywords = ["timer", "notification", "cli", "daemon", "productivity"]
 categories = ["command-line-utilities"]
+include = [
+    "src/**/*",
+    "assets/**/*",
+    "Cargo.toml",
+    "README.md",
+    "LICENSE",
+]
 
 [dependencies]
 clap = { version = "4.5", features = ["derive"] }
 daemonize = "0.5"
 nix = { version = "0.29", features = ["signal"] }
+rodio = "0.19"
